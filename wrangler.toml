@@ -1,0 +1,12 @@
+name = "skrmrp1"
+main = "worker.js"
+compatibility_date = "2026-07-14"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "patriki-sk-users"
+database_id = "d19961cc-46e2-4d7b-bf10-25eadfc3f966"
